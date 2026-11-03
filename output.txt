@@ -1,0 +1,16 @@
+Tokens:
+NUMBER:10
+PLUS
+NUMBER:5
+MUL
+NUMBER:2
+END
+
+AST:
+Binaryop:PLUS
+  Number:10
+  Binaryop:MUL
+    Number:5
+    Number:2
+
+Result: 20
